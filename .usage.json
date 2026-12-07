@@ -7,8 +7,8 @@
   "cacheSeconds": 3600,
   "metric": "verified-public-installations",
   "status": "ok",
-  "checkedAt": "2026-12-06T14:50:48.719Z",
-  "lastSuccessfulAt": "2026-12-06T14:50:48.719Z",
+  "checkedAt": "2026-12-07T17:49:05.637Z",
+  "lastSuccessfulAt": "2026-12-07T17:49:05.637Z",
   "repos": [
     "hrmcngs/hrmcngs",
     "yuqiuwuu/yuqiuwuu"
@@ -18,14 +18,14 @@
       "repository": "hrmcngs/hrmcngs",
       "evidence": "generator",
       "registered": false,
-      "lastVerifiedAt": "2026-12-06T14:50:48.719Z",
+      "lastVerifiedAt": "2026-12-07T17:49:05.637Z",
       "status": "verified"
     },
     {
       "repository": "yuqiuwuu/yuqiuwuu",
       "evidence": "generator",
       "registered": false,
-      "lastVerifiedAt": "2026-12-06T14:50:48.719Z",
+      "lastVerifiedAt": "2026-12-07T17:49:05.637Z",
       "status": "verified"
     }
   ],
