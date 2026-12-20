@@ -6,8 +6,8 @@
   "namedLogo": "github",
   "cacheSeconds": 3600,
   "metric": "verified-public-installations",
-  "status": "ok",
-  "checkedAt": "2026-12-19T11:12:14.282Z",
+  "status": "partial",
+  "checkedAt": "2026-12-20T11:20:38.438Z",
   "lastSuccessfulAt": "2026-12-19T11:12:14.282Z",
   "repos": [
     "hrmcngs/hrmcngs",
@@ -19,13 +19,13 @@
       "evidence": "generator",
       "registered": false,
       "lastVerifiedAt": "2026-12-19T11:12:14.282Z",
-      "status": "verified"
+      "status": "unavailable"
     },
     {
       "repository": "yuqiuwuu/yuqiuwuu",
       "evidence": "generator",
       "registered": false,
-      "lastVerifiedAt": "2026-12-19T11:12:14.282Z",
+      "lastVerifiedAt": "2026-12-20T11:20:38.438Z",
       "status": "verified"
     }
   ],
@@ -33,6 +33,10 @@
     "stars": 0,
     "forks": 0
   },
-  "warnings": [],
-  "pendingRepos": []
+  "warnings": [
+    "hrmcngs/hrmcngs: GitHub HTTP 504: /repos/hrmcngs/hrmcngs/contents/.github/github-stats-charts.json"
+  ],
+  "pendingRepos": [
+    "hrmcngs/hrmcngs"
+  ]
 }
